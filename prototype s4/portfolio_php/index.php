@@ -1,3 +1,4 @@
+<?php include 'data.php'; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,15 +13,14 @@
         <h2 style="color: white;">Mon <span style="color: blue;">Portfolio</span></h2>
         <div style="color: white;">
             <div class="categorie">
-                <img src="image/im3.jpg" alt="#">
-            <img src="image/im2.jpg" alt="#">
-            <img src="image/im4.jpg" alt="#">
+                <?php foreach ($nav_icons as $icon): ?>
+                    <img src="<?= $icon['src'] ?>" alt="<?= $icon['alt'] ?>">
+                <?php endforeach; ?>
             </div>
             
-            <h5><a href="#">Accuiel</a></h5>
-            <h5><a href="#">A &nbsp;propos</a></h5>
-            <h5><a href="#">Projets</a></h5>
-            <h5><a href="">Compétences</a></h5>
+            <?php foreach ($nav_links as $link): ?>
+                <h5><a href="<?= $link['href'] ?>"><?= $link['text'] ?></a></h5>
+            <?php endforeach; ?>
         
         </div>
     </nav>
@@ -36,14 +36,10 @@
     </div>
     <img src="image/image.png" alt="" class="img">
     <div class="info" style="color: white;">
-        <h5>En formation en développement web</h5>
-        <h6 style="color: blue;">Solicode/Autoformation</h6>
-        <h5>Toujours curieux</h5>
-        <h6 style="color: blue;">j'apprendre chaque jour de nouvelles technologies</h6>
-        <h5>passionné par le code</h5>
-        <h6 style="color: blue;">
-            parce que c'est plus qu'un métier, c'est un passion
-        </h6>
+        <?php foreach ($infos as $info): ?>
+            <h5><?= $info['titre'] ?></h5>
+            <h6 style="color: blue;"><?= $info['sous_titre'] ?></h6>
+        <?php endforeach; ?>
         <a href="#"> ✉️ Me contacter</a>
     </div>
     <hr style="color: gray;">
@@ -52,13 +48,13 @@
      <h1>technologies & Outils</h1>
      <h6 style="color: gray;">Voici les principales technologies et outils que j'utilise :</h6>
      <div class="end-img">
-        <img src="image/im5.jpg" alt="#">
-     <img src="image/im6.jpg" alt="#">
-     <img src="image/im7.jpg" alt="#">
-     <img src="image/im8.jpg" alt="#">
-     <img src="image/im9.jpg" alt="#">
-     <img src="image/im10.jpg" alt="#" class="im10">
-     <img src="image/im11.jpg" alt="#">
+        <?php foreach ($competences_imgs as $img): ?>
+            <?php if ($img['special'] === true): ?>
+                <img src="<?= $img['src'] ?>" alt="<?= $img['alt'] ?>" class="im10">
+            <?php else: ?>
+                <img src="<?= $img['src'] ?>" alt="<?= $img['alt'] ?>">
+            <?php endif; ?>
+        <?php endforeach; ?>
      </div>
      
     </div>
