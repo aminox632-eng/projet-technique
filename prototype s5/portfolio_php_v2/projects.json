@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "titre": "Portfolio Dynamique PHP",
+    "description": "Développement d'un portfolio personnel modulaire utilisant PHP, des fonctions réutilisables et un fichier JSON externe pour les projets.",
+    "technologies": ["PHP", "HTML5", "CSS3", "JSON"],
+    "statut": "Terminé",
+    "lien_github": "https://github.com/zoubair2/portfolio-php",
+    "lien_demo": "#"
+  },
+  {
+    "id": 2,
+    "titre": "BarberBook — Réservation en ligne",
+    "description": "Application web permettant aux clients de découvrir les services d'un salon de coiffure et de réserver un créneau horaire.",
+    "technologies": ["HTML5", "CSS3", "JavaScript", "PHP"],
+    "statut": "En cours",
+    "lien_github": "https://github.com/zoubair2/barberbook",
+    "lien_demo": "#"
+  },
+  {
+    "id": 3,
+    "titre": "PlayMate — Plateforme Gaming",
+    "description": "Interface moderne pour mettre en relation des joueurs et organiser des sessions de jeu collaboratives.",
+    "technologies": ["HTML5", "CSS3", "JavaScript"],
+    "statut": "Terminé",
+    "lien_github": "https://github.com/zoubair2/playmate",
+    "lien_demo": "#"
+  }
+]

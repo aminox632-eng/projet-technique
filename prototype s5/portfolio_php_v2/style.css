@@ -1,0 +1,161 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+nav{
+    display: flex;
+    border: 1px solid darkblue;
+}
+nav div{
+    display: flex;
+    margin-left: 550px;
+    gap: 90px;
+    justify-content: space-between;
+}
+nav div a{
+    text-decoration: none;
+    color: white;
+    display: flex;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+nav div a:hover{
+    transform: scale(1.1);
+    color: blue;
+}
+
+.im2{
+    display: flex;
+    min-width: 50px;
+}
+nav h2{
+    display: flex;
+    margin-left: 5px;
+}
+.txt{
+    max-width: 500px;
+    margin-left: 5%;
+}
+.info{
+    margin-left: 10%;
+    margin-top: 5%;
+}
+.info a{
+    position: absolute;
+    padding: 20px;
+    color: white;
+    background-color: blue;
+    border-radius: 50px;
+    margin-top: 5%;
+    text-decoration: none;
+}
+.end{
+    margin-top: 5%;
+    margin-left: 5%;
+    padding-bottom: 120px;
+}
+.img{
+    position: absolute;
+    margin-left: 49%;
+    max-width: 700px;
+    max-height: 700px;
+    border-radius: 2%;
+}
+.categorie{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    flex-direction: column;
+    gap: 42px;
+    margin-left: -55%;
+    margin-top: 23%;
+}
+hr{
+    margin-top: 15%;
+    width: 100%;
+}
+.end-img{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+.end-img img{
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+}
+.im10{
+    width: 150px !important;
+    height: 150px !important;
+}
+
+.projects-section{
+    margin-top: 5%;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+.projects-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    margin-top: 24px;
+}
+.project-card{
+    background-color: #0d0d1a;
+    border: 1px solid darkblue;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.project-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+.project-header h3{
+    margin: 0;
+    font-size: 1.1rem;
+    color: white;
+}
+.project-status{
+    font-size: 0.75rem;
+    padding: 4px 10px;
+    border-radius: 20px;
+    background-color: darkblue;
+    color: white;
+    white-space: nowrap;
+}
+.project-desc{
+    color: #cccccc;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    margin: 0;
+}
+.project-techs{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.tech-badge{
+    font-size: 0.75rem;
+    padding: 3px 8px;
+    border: 1px solid blue;
+    border-radius: 4px;
+    color: #99b3ff;
+}
+.project-link{
+    margin-top: auto;
+    color: #4d79ff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+.project-link:hover{
+    text-decoration: underline;
+}
